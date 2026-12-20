@@ -53,8 +53,6 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Spor",A Spor HD
 https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Spor",Sports TV
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Spor",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/v475753/trt1.png" group-title="Belgesel",TRT Belgesel HD
